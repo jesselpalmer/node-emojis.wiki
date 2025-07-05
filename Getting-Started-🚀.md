@@ -1,5 +1,3 @@
-# Getting Started 🚀
-
 This guide will help you get up and running with node-emojis in minutes!
 
 ## Table of Contents
