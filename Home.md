@@ -4,15 +4,15 @@ Welcome to the official wiki for **node-emojis** - a modern, tree-shakeable emoj
 
 ## 🚀 Quick Links
 
-- [Getting Started](./Getting-Started.md) - Installation and basic usage
-- [API Reference](./API-Reference.md) - Complete API documentation
-- [FAQ](./FAQ.md) - Frequently asked questions
-- [Recipes & Examples](./Recipes-and-Examples.md) - Common use cases and patterns
-- [Migration Guide](./Migration-Guide.md) - Upgrading from v0.x to v1.0
+- [Getting Started](./Getting-Started) - Installation and basic usage
+- [API Reference](./API-Reference) - Complete API documentation
+- [FAQ](./FAQ) - Frequently asked questions
+- [Recipes & Examples](./Recipes-and-Examples) - Common use cases and patterns
+- [Migration Guide](./Migration-Guide) - Upgrading from v0.x to v1.0
 
 ## 📦 What is node-emojis?
 
-node-emojis is a comprehensive emoji library that provides:
+`node-emojis` is a comprehensive emoji library that provides:
 
 - 🌳 **Tree-shakeable** - Import only what you need
 - 📦 **360+ emojis** from Unicode 1.0 to 15.0
