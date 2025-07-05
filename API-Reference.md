@@ -514,7 +514,7 @@ type SkinTone = 'light' | 'medium-light' | 'medium' | 'medium-dark' | 'dark'
 
 ---
 
-Need more details? Check our [examples](./Recipes-and-Examples) or [open an issue](https://github.com/jesselpalmer/node-emojis/issues)!
+Need more details? Check our [examples](./Recipes-&-Examples) or [open an issue](https://github.com/jesselpalmer/node-emojis/issues)!
 
 ---
 
