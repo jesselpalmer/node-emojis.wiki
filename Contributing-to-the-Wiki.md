@@ -1,335 +1,126 @@
-Help us improve the node-emojis documentation by contributing to this wiki!
+Thank you for your interest in improving the `node-emojis` documentation! This guide will help you contribute to our GitHub Wiki.
 
-## Table of Contents
+## Getting Started
 
-- [How to Contribute](#how-to-contribute)
-- [Wiki Structure](#wiki-structure)
-- [Content Guidelines](#content-guidelines)
-- [Editing Pages](#editing-pages)
-- [Creating New Pages](#creating-new-pages)
-- [Content Ideas](#content-ideas)
+1. **Access the Wiki**: Navigate to the [node-emojis Wiki](https://github.com/jesselpalmer/node-emojis/wiki)
+2. **Find the Edit Button**: Click the "Edit" button on any page you want to improve
+3. **Make Your Changes**: Use GitHub's built-in editor to make your improvements
+4. **Save Your Edits**: Click "Save Page" when you're done - changes are immediate!
 
----
+## What to Contribute
 
-## How to Contribute
+### Types of Contributions We Welcome
 
-There are several ways to contribute to the wiki:
+- **Clarifications**: Make existing documentation clearer
+- **Examples**: Add practical code examples
+- **Corrections**: Fix typos, broken links, or technical errors
+- **Expansions**: Add missing information or new sections
+- **Translations**: Help translate docs to other languages
 
-### 1. **Report Issues**
+### Areas That Need Help
 
-Found outdated information or broken links? [Open an issue](https://github.com/jesselpalmer/node-emojis/issues) with the label `documentation`.
+- **Recipes & Examples**: More real-world usage examples
+- **FAQ**: Common questions and solutions
+- **Migration Guide**: Tips for specific migration scenarios
+- **Advanced Usage**: Performance optimization techniques
 
-### 2. **Suggest Improvements**
+## Writing Guidelines
 
-Have ideas for new content or better organization? [Start a discussion](https://github.com/jesselpalmer/node-emojis/discussions).
+### Style Guide
 
-### 3. **Edit Existing Pages**
+- **Be Clear**: Write for developers of all experience levels
+- **Be Concise**: Get to the point without sacrificing clarity
+- **Be Practical**: Include working code examples
+- **Be Consistent**: Follow the existing documentation style
 
-See a typo or want to clarify something? Edit the page directly on GitHub.
+### Formatting
 
-### 4. **Create New Content**
-
-Want to add a new tutorial or example? Follow our guidelines below.
-
----
-
-## Wiki Structure
-
-Our wiki is organized into these main sections:
-
-```text
-📚 Wiki Structure
-├── 🏠 Home.md                    # Welcome page and navigation
-├── 🚀 Getting-Started.md         # Installation and basic usage
-├── 📖 API-Reference.md           # Complete API documentation
-├── ❓ FAQ.md                     # Frequently asked questions
-├── 🍳 Recipes-and-Examples.md    # Practical examples and patterns
-├── 🔧 Advanced-Usage.md          # Advanced patterns and optimization
-├── 📈 Migration-Guide.md         # Upgrading guides
-└── 📝 Contributing-to-Wiki.md    # This page
-```
-
-### Page Categories
-
-- **Core Documentation**: Essential pages that every user needs
-- **Tutorials**: Step-by-step guides for specific tasks
-- **Examples**: Real-world usage patterns and recipes
-- **Reference**: Detailed API and configuration documentation
-
----
-
-## Content Guidelines
-
-### Writing Style
-
-- **Clear and Concise**: Use simple language and short sentences
-- **Practical**: Focus on actionable information and real examples
-- **Beginner-Friendly**: Assume readers are new to the library
-- **Up-to-Date**: Ensure all code examples work with the latest version
+- Use **Markdown** formatting
+- Include code blocks with syntax highlighting:
+  ```javascript
+  const emojis = require('node-emojis')
+  console.log(emojis.fire) // 🔥
+  ```
+- Use headers to organize content
+- Add links to relevant sections
 
 ### Code Examples
 
-✅ **Good Example**:
+When adding code examples:
 
+1. **Test Your Code**: Ensure all examples work with the current version
+2. **Show Common Use Cases**: Focus on practical, real-world scenarios
+3. **Include Both Styles**: Show CommonJS and ES modules when relevant
+4. **Add Comments**: Explain what the code does
+
+Example:
 ```javascript
-const emojis = require('node-emojis')
+// CommonJS
 const { search } = require('node-emojis/search')
+
+// ES Modules
+import { search } from 'node-emojis/search'
 
 // Search for happy emojis
 const results = search('happy')
-console.log(results[0].emoji) // 😊
+console.log(results[0]) // { name: 'smile', emoji: '😊', ... }
 ```
 
-❌ **Poor Example**:
+## Wiki Structure
 
-```javascript
-// This won't work in v1.0
-const emoji = require('node-emojis')
-emoji.get('smile')
-```
+### Page Organization
 
-### Formatting Standards
+- **[[Home]]**: Overview and quick links
+- **[[Getting Started]]**: Installation and basic usage
+- **[[API Reference]]**: Complete API documentation
+- **[[Frequently Asked Questions (FAQ)]]**: Common questions
+- **[[Migration Guide]]**: Upgrading guides
+- **[[Advanced Usage]]**: Performance and optimization
+- **[[Recipes and Examples]]**: Practical examples
 
-- Use **emoji headers** for visual appeal: `# Getting Started 🚀`
-- Include **table of contents** for longer pages
-- Use **code blocks** with language specification
-- Add **explanatory comments** in code examples
-- Include **"Last updated"** footer with version info
+### Creating New Pages
 
-### Required Sections
+1. Use descriptive page names
+2. Add new pages to relevant sections
+3. Update the sidebar navigation if needed
+4. Link from related pages
 
-Every major page should include:
+## Best Practices
 
-1. **Clear title with emoji**
-2. **Table of contents**
-3. **Introduction paragraph**
-4. **Practical examples**
-5. **Related links**
-6. **Footer with update info**
+### Do's
 
----
+- ✅ Test all code examples
+- ✅ Check for broken links
+- ✅ Preview your changes before saving
+- ✅ Keep examples up-to-date with the latest API
+- ✅ Use clear, descriptive headings
+- ✅ Include "See also" sections for related topics
 
-## Editing Pages
+### Don'ts
 
-### Quick Edits
+- ❌ Don't delete content without discussion
+- ❌ Don't add untested code
+- ❌ Don't change the overall structure without consensus
+- ❌ Don't add promotional or off-topic content
 
-For small changes like typos or clarifications:
+## Getting Help
 
-1. Navigate to the page on GitHub
-2. Click the **"Edit"** button (pencil icon)
-3. Make your changes
-4. Add a clear commit message
-5. Create a pull request
+If you need help or have questions:
 
-### Major Changes
-
-For significant updates:
-
-1. **Fork** the repository
-2. **Clone** your fork locally
-3. Create a **feature branch**: `git checkout -b docs/improve-api-reference`
-4. Make your changes
-5. **Test** all code examples
-6. **Commit** with descriptive messages
-7. **Push** and create a pull request
-
-### Local Development
-
-To work on wiki content locally:
-
-```bash
-# Clone the repository
-git clone https://github.com/jesselpalmer/node-emojis.git
-cd node-emojis
-
-# Create a branch for your changes
-git checkout -b docs/your-improvement
-
-# Make changes to wiki files
-# Test any code examples you add
-
-# Commit and push
-git add .
-git commit -m "docs: improve search examples in wiki"
-git push origin docs/your-improvement
-```
-
----
-
-## Creating New Pages
-
-### Before Creating
-
-Ask yourself:
-
-- Is this information already covered elsewhere?
-- Would this be better as part of an existing page?
-- Is this specific to node-emojis or too general?
-
-### Page Structure Template
-
-Use this template for new pages:
-
-```markdown
-# Page Title 🎯
-
-Brief description of what this page covers.
-
-## Table of Contents
-
-- [Section 1](#section-1)
-- [Section 2](#section-2)
-- [Section 3](#section-3)
-
----
-
-## Section 1
-
-Content with practical examples...
-
-```javascript
-// Code example
-const emojis = require('node-emojis')
-console.log(emojis.fire) // 🔥
-```
-
-### Subsection
-
-More detailed information...
-
----
-
-## Section 2
-
-Additional content...
-
----
-
-## Related Pages
-
-- [Getting Started](./Getting-Started)
-- [API Reference](./API-Reference)
-
----
-
-## Template End
-
-Last updated: July 2025 | Version: 1.0.0
-
-### Naming Conventions
-
-- Use **kebab-case** for file names: `advanced-usage.md`
-- Use **descriptive names**: `skin-tone-tutorial.md` not `tutorial.md`
-- Avoid **special characters** except hyphens
-- Keep names **concise** but clear
-
----
-
-## Review Process
-
-### What We Look For
-
-- **Accuracy**: All code examples work as written
-- **Clarity**: Information is easy to understand
-- **Completeness**: Examples include necessary imports/setup
-- **Consistency**: Follows our style and format guidelines
-- **Value**: Adds meaningful information for users
-
-### Review Timeline
-
-- **Quick fixes**: Usually reviewed within 24-48 hours
-- **New content**: May take 3-5 days for thorough review
-- **Major changes**: Could take up to a week
-
-### Feedback and Revisions
-
-- We'll provide **constructive feedback** on improvements
-- Multiple **review rounds** may be needed for major changes
-- We're here to **help you succeed** - don't hesitate to ask questions!
-
----
-
-## Content Ideas
-
-Looking for ways to contribute? Here are some ideas:
-
-### Tutorials Needed
-
-- **Framework Integration**: Detailed guides for React, Vue, Angular
-- **Testing**: How to test applications that use node-emojis
-- **Performance**: Advanced optimization techniques
-- **Accessibility**: Making emojis accessible to screen readers
-
-### Examples Wanted
-
-- **Real-world Applications**: How companies use node-emojis
-- **Creative Uses**: Unique ways to incorporate emojis
-- **Troubleshooting**: Common problems and solutions
-- **Best Practices**: Patterns from experienced users
-
-### Reference Material
-
-- **Emoji Categories**: Detailed lists with descriptions
-- **Browser Compatibility**: Emoji support across different browsers
-- **Unicode Information**: Technical details about emoji standards
-
----
-
-## Style Guide
-
-### Emoji Usage
-
-- Use emojis **sparingly** in content (not every sentence)
-- **Always** include emojis in section headers
-- Use **relevant** emojis that add meaning
-- Keep emoji **consistent** within pages
-
-### Code Style
-
-```javascript
-// ✅ Good: Clear imports and comments
-const emojis = require('node-emojis')
-const { search } = require('node-emojis/search')
-
-// Search for food emojis
-const foodEmojis = search('food')
-
-// ❌ Avoid: Unclear or outdated examples
-const emoji = require('node-emojis')
-emoji.get('fire') // This API changed in v1.0
-```
-
-### Links and References
-
-- Use **relative links** for wiki pages: `[API Reference](./API-Reference)`
-- Use **absolute URLs** for external links
-- Always **test links** before submitting
-- Include **meaningful link text** (not "click here")
-
----
+1. **Check Existing Docs**: The answer might already be documented
+2. **Open a Discussion**: Use [GitHub Discussions](https://github.com/jesselpalmer/node-emojis/discussions) for questions
+3. **File an Issue**: For bugs or major documentation gaps, [open an issue](https://github.com/jesselpalmer/node-emojis/issues)
 
 ## Recognition
 
-Contributors to the wiki will be:
-
-- **Credited** in our README
-- **Mentioned** in release notes (for significant contributions)
-- **Invited** to join our contributors team
-- **Featured** in our community showcase
+We appreciate all contributions! Regular contributors may be:
+- Mentioned in release notes
+- Added to the contributors list
+- Given additional permissions for wiki maintenance
 
 ---
 
-## Questions?
-
-Need help contributing? Here's how to get support:
-
-- 💬 [Start a discussion](https://github.com/jesselpalmer/node-emojis/discussions)
-- 📧 Email us at [jesselpalmer@gmail.com](mailto:jesselpalmer@gmail.com)
-- 🐛 [Open an issue](https://github.com/jesselpalmer/node-emojis/issues) for documentation bugs
-
----
-
-**Thank you for helping make node-emojis documentation better for everyone!** 🙏
+Thank you for helping make `node-emojis` documentation better for everyone! 🎉
 
 ---
 
