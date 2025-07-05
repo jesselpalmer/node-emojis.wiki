@@ -188,7 +188,7 @@ Ensure your `tsconfig.json` includes:
 Now that you have node-emojis installed and working:
 
 1. 📖 Check the [API Reference](./API-Reference) for detailed documentation
-2. 🍳 Explore [Recipes & Examples](./Recipes-and-Examples) for common patterns
+2. 🍳 Explore [Recipes & Examples](./Recipes-&-Examples) for common patterns
 3. 🔍 Learn about [Search Functionality](./API-Reference#search-module)
 4. 🎨 Understand [Skin Tone Support](./API-Reference#skin-tones-module)
 5. 📦 Optimize with [Tree Shaking](./Advanced-Usage#tree-shaking)
