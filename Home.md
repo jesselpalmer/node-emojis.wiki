@@ -6,7 +6,7 @@ Welcome to the official wiki for **node-emojis** - a modern, tree-shakeable emoj
 
 - [Getting Started](./Getting-Started) - Installation and basic usage
 - [API Reference](./API-Reference) - Complete API documentation
-- [FAQ](./FAQ) - Frequently asked questions
+- [FAQ](./Frequently-Asked-Questions-(FAQ)) - Frequently asked questions
 - [Recipes & Examples](./Recipes-and-Examples) - Common use cases and patterns
 - [Migration Guide](./Migration-Guide) - Upgrading from v0.x to v1.0
 
