@@ -1,5 +1,3 @@
-# API Reference 📚
-
 Complete API documentation for all node-emojis modules and functions.
 
 ## Table of Contents
