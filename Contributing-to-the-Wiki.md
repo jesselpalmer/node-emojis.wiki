@@ -76,7 +76,7 @@ console.log(results[0]) // { name: 'smile', emoji: '😊', ... }
 - **[[Frequently Asked Questions (FAQ)]]**: Common questions
 - **[[Migration Guide]]**: Upgrading guides
 - **[[Advanced Usage]]**: Performance and optimization
-- **[[Recipes and Examples]]**: Practical examples
+- **[[Recipes & Examples]]**: Practical examples
 
 ### Creating New Pages
 
